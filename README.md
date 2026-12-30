@@ -1,6 +1,6 @@
 # Hi, I'm Hoàng Bảo Phúc 👋
 
-Backend Developer in Ho Chi Minh City, Vietnam. Final-year Software Engineering student at FPT University.
+Backend Developer in Ho Chi Minh City, Vietnam.
 
 I like problems where many people act at the same moment and the data still has to be right.
 
