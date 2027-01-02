@@ -1,6 +1,6 @@
 # Hi, I'm Hoàng Bảo Phúc 👋
 
-Backend Developer in Ho Chi Minh City, Vietnam.
+Backend Developer in Ho Chi Minh City, Vietnam. I also build frontends with React and Next.js.
 
 
 ## Tech
